@@ -16,8 +16,7 @@ export default function ProjectCarousel({ slides }) {
 
   return (
     <div className="relative w-full min-w-0 overflow-hidden rounded-[2px] bg-[#efeee9]">
-      {/* Mantiene la proporción 8:5 y reserva el espacio exacto */}
-      <div className="aspect-[8/5] w-full" />
+      <div className="aspect-[16/9] w-full" />
 
       {/* Contenedor absoluto que ocupa el espacio del aspect-ratio */}
       <div className="absolute inset-0 h-full w-full">
